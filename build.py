@@ -54,6 +54,7 @@ def schema(lang):
          "url": BASE},
         {"@context": "https://schema.org", "@type": "MobileApplication", "name": NAME[lang],
          "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication",
+         "downloadUrl": "https://apps.apple.com/app/id6855335150",
          "url": BASE, "image": BASE + "icon-512.png",
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}},
     ]
